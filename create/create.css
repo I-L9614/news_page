@@ -1,0 +1,26 @@
+.container {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+}
+
+.container section {
+    display: flex;
+    flex-grow: 4;
+    align-items: center;
+    background-color: rgb(129, 155, 95);
+    width: 100%;
+    justify-content: center;
+    border-radius: 10px;
+}
+
+.image-section {
+    display: flex;
+    gap: 40px;
+}
+
+.titl-sectionc #title{
+    border-radius: 20px;
+}
